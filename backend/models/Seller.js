@@ -1,0 +1,22 @@
+const mongoose = require("mongoose")
+
+const SellerSchema = mongoose.Schema({
+    name:String,
+    email:{
+        type:String,
+        unique:true,
+        require:true
+    },
+    password:String,
+    otp:String,
+    isEmailVerified:{
+        type:Boolean,
+        default: false
+    },
+    role:{
+        type:String,
+        default:"seller"
+    }
+})
+
+module.exports = mongoose.model("Seller",SellerSchema)
