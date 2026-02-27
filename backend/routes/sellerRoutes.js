@@ -99,7 +99,8 @@ router.post("/login", async (req, res) => {
             seller: {
                 id: seller._id,
                 name: seller.name,
-                email: seller.email
+                email: seller.email,
+                role: seller.role
             }
         })
     }
